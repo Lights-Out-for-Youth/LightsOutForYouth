@@ -10,7 +10,7 @@ async function loadSite() {
     const data = await res.json();
 
     // Sections intentionally not rendered on homepage (hero is primary content)
-    // Footer is now static HTML (see site.html) and is not overwritten here.
+    // The shared contact footer is rendered by footer.js.
   } catch (err) {
     console.error(err);
     if (root) root.textContent = 'Error loading site.';
